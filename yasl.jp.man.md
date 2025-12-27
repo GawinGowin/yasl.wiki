@@ -190,7 +190,7 @@ yasl(1)
 
           #!  // 引数をドロップ
 
-          "YASL0
+          "YASL\n"
           "my name is "
           "Hello, "
           #
