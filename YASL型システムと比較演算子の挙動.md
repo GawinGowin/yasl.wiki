@@ -399,6 +399,4 @@ YASLは以下の4つのデータ型をサポートしています：
 6. **異なる型の比較は常に偽を返すことを前提とする**: バグを避けるため、この仕様を理解しておく
 
 ## 関連ドキュメント
-
-- [yasl.jp.man.md](./yasl.jp.man.md) - YASLの日本語マニュアル（完全版）
-- [YASLのリストデータ型とスタック要素.md](./YASLのリストデータ型とスタック要素.md) - データ型の詳細
+- [yasl.jp.man.md](https://github.com/GawinGowin/yasl/wiki/yasl.jp.man) - YASLの日本語マニュアル（完全版）
