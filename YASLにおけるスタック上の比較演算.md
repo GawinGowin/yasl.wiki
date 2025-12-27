@@ -172,7 +172,4 @@ N:<比較演算子>:N
    - スタック1で比較した結果を条件分岐に使う場合は、結果をスタック0に移動する必要がある
 
 ## 参照
-
-- `/workspace/test_compare_stack1` - 基本的な比較演算のテストプログラム
-- `/workspace/test_stack_order` - スタック順序と演算の関係を確認するテストプログラム
-- `docs/yasl.jp.man.md` - YASL日本語マニュアル
+- `yasl.jp.man.md` - YASL日本語マニュアル
